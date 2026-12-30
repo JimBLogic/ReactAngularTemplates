@@ -1,64 +1,50 @@
-
 # Frontend Component Library
 
-This repository contains a curated set of React and Angular UI components styled with Tailwind CSS, designed for real-world business applications.
+**English** · [Español](README.es.md)
 
-## Component Sets
+A collection of React (TSX) and Angular (HTML) frontend examples styled with Tailwind CSS. These are source templates and integration examples, not a standalone application or a production-ready UI package.
 
-**Cyberpunk Theme**
-- Authentication form (React)
-- Dashboard (React & Angular)
-- Landing page (React & Angular)
-- Contact form (React & Angular)
-- User profile (React & Angular)
-- Data table (React & Angular)
+## Browse the component sets
 
-**Modern Theme**
-- Authentication form (React)
-- Analytics dashboard (React & Angular)
-- Landing page (React & Angular)
-- Contact form with validation (React & Angular)
-- User profile (React & Angular)
-- Data table (React & Angular)
+| Theme | React | Angular HTML |
+| --- | --- | --- |
+| [Cyberpunk (Template1)](Template1/) | Authentication, dashboard, landing page, contact form, profile, table | Dashboard, landing page, contact form, profile, table |
+| [Modern (Template2)](Template2/) | Authentication, dashboard, landing page, contact form, profile, table | Dashboard, landing page, contact form, profile, table |
+| [Classic (Template3)](Template3/) | Authentication, dashboard, landing page, contact form, profile, table | Not provided |
 
-**Classic Theme**
-- Authentication form (React)
-- Dashboard (React)
-- Landing page (React)
-- Contact form (React)
-- User profile (React)
-- Data table (React)
+Some examples are incomplete: in Template1 and Template2, the React dashboard, profile and table files contain only placeholder comments. Legacy `.old.tsx` files remain in both folders; review their contents and dependencies before selecting a starting point.
 
-## Getting Started
+## Getting started
 
-1. Install dependencies: `npm install`
-2. Preview components: open `component-viewer.html`
-3. Copy any component to your project as needed
-
-## Requirements
-
-- Node.js 16+
-- React 18+ or Angular 15+
-- Tailwind CSS 3.3+
-- TypeScript 5.0+
-
-## Features
-
-- Responsive layouts
-- Accessibility best practices
-- Input validation
-- Multi-language support (EN, ES, JA, UR)
-
-## Testing
+1. Browse the source directories above. To explore the catalogue in a browser, download or clone the repository and open [component-viewer.html](component-viewer.html). It shows React component descriptions and source paths, not live renderings of all components; it loads scripts from external CDNs.
+2. Check that Node.js and npm are installed. [package.json](package.json) declares Node.js 16+ and npm 8+ as minimums; use a supported Node.js release for new work.
 
 ```bash
-npm run validate  # Type check
-npm start         # Development server
-npm run build     # Production build
+node --version
+npm --version
 ```
 
-See `DEPLOYMENT.md` for deployment instructions.
+3. From the repository root, install locked dependencies and run the source checks:
 
----
+```bash
+npm ci
+npm run validate
+npm run build
+```
 
-**Version**: 2.0 | **License**: MIT
+4. Integrate the selected source into your own React or Angular project. See the [integration and deployment guide](DEPLOYMENT.md).
+
+## Integration scope
+
+- React examples target React 18+ with TypeScript and Tailwind CSS.
+- Angular examples are HTML template fragments; they require an existing Angular application, matching component logic, bindings, routing and assets. This repository does not include an Angular workspace.
+- Examples include responsive design, accessibility and input-validation patterns, and translation resources in English, Spanish, Japanese and Urdu. These are examples rather than independently verified accessibility, security or localization guarantees.
+- Review forms, sample assets, external services and analytics hooks before integrating; do not enter real credentials or personal data into the catalogue or examples.
+
+## What the repository checks
+
+`npm run validate` and `npm run build` perform TypeScript checks without emitting a production bundle. The [TypeScript configuration](tsconfig.json) includes Template1 and Template2, not Template3 or a complete Angular build. The `test` and `dev` scripts are informational, and there is no `npm start` script. The `preview` script names a different file than the actual catalogue; open the HTML file directly.
+
+These checks do not establish browser compatibility, full accessibility, security, production readiness or end-to-end testing.
+
+**Package version:** 2.0.0 · **License declaration:** MIT in package.json. A standalone LICENSE file is not present in this revision.
