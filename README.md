@@ -43,7 +43,7 @@ npm run build
 
 ## What the repository checks
 
-`npm run validate` and `npm run build` perform TypeScript checks without emitting a production bundle. The [TypeScript configuration](tsconfig.json) includes Template1 and Template2, not Template3 or a complete Angular build. The `test` and `dev` scripts are informational, and there is no `npm start` script. The `preview` script names a different file than the actual catalogue; open the HTML file directly.
+`npm run validate` and `npm run build` perform TypeScript checks without emitting a production bundle. The [TypeScript configuration](tsconfig.json) includes Template1, Template2 and Template3, not a complete Angular build. It explicitly omits only two archived dashboard source files ([Template1](Template1/DashboardTailwindReact.old.tsx), [Template2](Template2/DashboardTailwindReact.old.tsx)) because their `../devsecops-security` dependency is not present. They remain historical references, not usable or validated components. The other six `.old.tsx` files remain in the TypeScript checks; the current dashboard placeholders are still included, and passing the type check does not mean they are implemented. The `test` and `dev` scripts are informational, and there is no `npm start` script. The `preview` script names a different file than the actual catalogue; open the HTML file directly.
 
 These checks do not establish browser compatibility, full accessibility, security, production readiness or end-to-end testing.
 

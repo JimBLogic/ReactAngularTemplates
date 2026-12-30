@@ -22,9 +22,12 @@
   },
   "include": [
     "Template1/**/*",
-    "Template2/**/*"
+    "Template2/**/*",
+    "Template3/**/*"
   ],
   "exclude": [
-    "node_modules"
+    "node_modules",
+    "Template1/DashboardTailwindReact.old.tsx",
+    "Template2/DashboardTailwindReact.old.tsx"
   ]
 }

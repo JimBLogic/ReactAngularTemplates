@@ -43,7 +43,7 @@ npm run build
 
 ## Qué comprueba el repositorio
 
-`npm run validate` y `npm run build` comprueban TypeScript sin generar un paquete de producción. La [configuración de TypeScript](tsconfig.json) incluye Template1 y Template2, no Template3 ni una compilación completa de Angular. Los scripts `test` y `dev` son informativos y no existe un script `npm start`. El script `preview` menciona un archivo distinto al del catálogo real; abre directamente el HTML.
+`npm run validate` y `npm run build` comprueban TypeScript sin generar un paquete de producción. La [configuración de TypeScript](tsconfig.json) incluye Template1, Template2 y Template3, no una compilación completa de Angular. Excluye expresamente solo dos archivos históricos del panel de control ([Template1](Template1/DashboardTailwindReact.old.tsx), [Template2](Template2/DashboardTailwindReact.old.tsx)) porque falta su dependencia `../devsecops-security`. Se conservan como referencias históricas, no como componentes utilizables o validados. Los otros seis archivos `.old.tsx` siguen incluidos en las comprobaciones TypeScript; los marcadores de posición actuales del panel de control también se comprueban, y superar la comprobación de tipos no significa que estén implementados. Los scripts `test` y `dev` son informativos y no existe un script `npm start`. El script `preview` menciona un archivo distinto al del catálogo real; abre directamente el HTML.
 
 Estas comprobaciones no acreditan compatibilidad con navegadores, accesibilidad completa, seguridad, preparación para producción ni pruebas de extremo a extremo.
 
