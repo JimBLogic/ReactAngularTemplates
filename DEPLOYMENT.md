@@ -16,7 +16,7 @@ npm run validate
 npm run build
 ```
 
-The commands validate TypeScript without producing JavaScript or a deployable build directory; [tsconfig.json](tsconfig.json) includes Template1 and Template2 only. The existing CI uses `npm install` and checks with Node.js 18 and 20; that describes its configuration, not a new successful test.
+The commands validate TypeScript without producing JavaScript or a deployable build directory; [tsconfig.json](tsconfig.json) includes all three template directories. Two explicitly excluded historical dashboard files ([Template1](Template1/DashboardTailwindReact.old.tsx), [Template2](Template2/DashboardTailwindReact.old.tsx)) depend on an unavailable `../devsecops-security` module and cannot be integrated as supplied. The remaining six `.old.tsx` files and all current React source examples are still checked. The existing CI uses `npm install` and Node.js 18 and 20; passing a type check does not establish that placeholders are implemented or that a browser integration is safe.
 
 ## 2. Inspect the catalogue
 

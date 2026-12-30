@@ -16,7 +16,7 @@ npm run validate
 npm run build
 ```
 
-Los comandos validan TypeScript sin generar JavaScript ni un directorio de compilación publicable; [tsconfig.json](tsconfig.json) solo incluye Template1 y Template2. La integración continua existente usa `npm install` y comprobaciones con Node.js 18 y 20; esto describe su configuración, no una nueva prueba superada.
+Los comandos validan TypeScript sin generar JavaScript ni un directorio de compilación publicable; [tsconfig.json](tsconfig.json) incluye las tres carpetas de plantillas. Dos archivos históricos del panel de control excluidos expresamente ([Template1](Template1/DashboardTailwindReact.old.tsx), [Template2](Template2/DashboardTailwindReact.old.tsx)) dependen de un módulo `../devsecops-security` que no está disponible y no pueden integrarse tal como están. Los otros seis archivos `.old.tsx` y todos los ejemplos de código React actuales siguen comprobándose. La integración continua existente usa `npm install` y Node.js 18 y 20; superar la comprobación de tipos no acredita que estén implementados los marcadores de posición ni que la integración en el navegador sea segura.
 
 ## 2. Consultar el catálogo
 
