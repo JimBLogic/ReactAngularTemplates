@@ -40,6 +40,8 @@ Este repositorio no dispone de servidor `npm start`. Los scripts `dev` y `previe
 
 ## 5. Publicar y proteger la privacidad de visitantes
 
+Consulta la [atribución de terceros y comprobación de derechos](THIRD_PARTY_NOTICES.md#español). Sustituye las marcas de ejemplo y fotografías no verificadas por recursos propios o de licencia documentada antes de publicar; un enlace a la fuente o la licencia del paquete no acredita derechos sobre imágenes de terceros.
+
 - Compila la aplicación de destino y publica su resultado siguiendo las instrucciones de ese proyecto. Aquí no se proporciona una imagen Docker en la raíz, un archivo `.env.example` ni un servicio web.
 - La colección contiene ejemplos preparados para incorporar analítica, no un servicio de analítica configurado. Examina las conexiones y peticiones de red, mantén desactivada la analítica opcional salvo que sea expresamente necesaria y evita enviar datos reales a los ejemplos. Nunca incorpores claves privadas ni credenciales de servicios en variables o código frontend.
 - Revisa dependencias, seguridad, accesibilidad, traducciones, peticiones de red y cualquier almacenamiento o cookie de la aplicación integrada. Documenta los recursos de terceros necesarios y cualquier recopilación de datos; cuando las cookies o el seguimiento opcionales requieran consentimiento, obtén ese consentimiento antes de activarlos. Esta colección no ofrece garantías de privacidad ni seguridad.

@@ -40,6 +40,8 @@ There is no `npm start` server in this repository. The `dev` and `preview` scrip
 
 ## 5. Deploy and protect visitor privacy
 
+Check the [third-party attribution and rights checklist](THIRD_PARTY_NOTICES.md). Replace sample brands and unverified photographs with your own or documented licensed assets before deployment; a source link or package license is not clearance for third-party images.
+
 - Build the destination application and deploy its generated output using that project's instructions. No root Docker image, `.env.example` or web service is provided here.
 - The collection includes analytics-ready examples, not a configured analytics service. Inspect hooks and network requests, keep optional analytics disabled unless explicitly needed, and avoid sending real data to examples. Never embed private keys or service credentials into frontend variables or source.
 - Review dependencies, security, accessibility, translations, network requests and any storage or cookies in the integrated application. Document necessary third-party resources and any data collection; where optional cookies or tracking require consent, obtain it before activation. A privacy or security guarantee is outside this collection's scope.
