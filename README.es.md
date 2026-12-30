@@ -49,3 +49,5 @@ npm run build
 Estas comprobaciones no acreditan compatibilidad con navegadores, accesibilidad completa, seguridad, preparación para producción ni pruebas de extremo a extremo.
 
 **Versión del paquete:** 2.0.0 · **Licencia declarada:** MIT en package.json. No hay un archivo LICENSE independiente en esta revisión.
+
+Lee la [atribución de terceros y comprobación de derechos](THIRD_PARTY_NOTICES.md#español) antes de reutilizar o publicar los ejemplos, en particular las fotografías de ejemplo remotas, las marcas y los avisos de dependencias.

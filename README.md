@@ -49,3 +49,5 @@ npm run build
 These checks do not establish browser compatibility, full accessibility, security, production readiness or end-to-end testing.
 
 **Package version:** 2.0.0 · **License declaration:** MIT in package.json. A standalone LICENSE file is not present in this revision.
+
+Read the [third-party attribution and rights checklist](THIRD_PARTY_NOTICES.md) before reusing or publishing examples, particularly remote sample photos, brand references and dependency notices.
