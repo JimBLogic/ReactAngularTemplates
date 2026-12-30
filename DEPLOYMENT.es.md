@@ -22,13 +22,13 @@ Los comandos validan TypeScript sin generar JavaScript ni un directorio de compi
 
 Abre [component-viewer.html](component-viewer.html) en tu navegador desde una copia local. Muestra los datos descriptivos y rutas del catálogo React, no ejemplos interactivos de todos los componentes. Solicita scripts de React, React DOM, Babel y Tailwind a CDN externos, por lo que requiere acceso a esos recursos a través de la red. No interpretes las etiquetas de estado como prueba de preparación para producción.
 
-Este repositorio no dispone de servidor `npm start`. Los scripts `dev` y `preview` muestran instrucciones; el segundo menciona un archivo inexistente.
+Este repositorio no dispone de servidor `npm start`. Los scripts `dev` y `preview` muestran instrucciones; `npm run preview` indica el archivo del catálogo, pero no lo abre ni inicia un servidor.
 
 ## 3. Integrar ejemplos de React
 
 1. Crea o elige un proyecto React con TypeScript. Configura Tailwind CSS siguiendo el procedimiento recomendado para las herramientas elegidas en ese proyecto.
 2. Examina un ejemplo de código como [Template1/LandingPageTailwindReact.tsx](Template1/LandingPageTailwindReact.tsx). Revisa sus importaciones y copia los módulos relacionados y recursos de traducción necesarios a las rutas correspondientes del proyecto de destino.
-3. Sustituye datos, recursos, rutas y funciones de ejemplo por los equivalentes de tu aplicación. Evita copiar archivos que solo contengan marcadores de posición o depender de código antiguo sin revisarlo.
+3. Sustituye datos, recursos, rutas y funciones de ejemplo por los equivalentes de tu aplicación. Evita copiar archivos que solo contengan marcadores de posición o depender de código antiguo sin revisarlo. Algunas rutas de imágenes de ejemplo no están incluidas y algunos enlaces a anclas carecen de su sección correspondiente (por ejemplo, `#contact` en la página de inicio clásica). Comprueba cada ruta y ancla en la aplicación integrada, en lugar de dar por hecho que están completas.
 4. Sigue las instrucciones de desarrollo, pruebas y compilación del proyecto de destino. Valida los componentes integrados: interacciones, estados adaptables, navegación y accesibilidad.
 
 ## 4. Integrar ejemplos HTML de Angular
