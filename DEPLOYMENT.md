@@ -22,13 +22,13 @@ The commands validate TypeScript without producing JavaScript or a deployable bu
 
 Open [component-viewer.html](component-viewer.html) in your browser from a local checkout. It displays the React catalogue metadata and paths, not live examples of every component. It requests React, React DOM, Babel and Tailwind scripts from external CDNs, so it requires network access to those resources. Do not treat its status badges as proof of production readiness.
 
-There is no `npm start` server in this repository. The `dev` and `preview` scripts print instructions; the latter names a nonexistent file.
+There is no `npm start` server in this repository. The `dev` and `preview` scripts print instructions; `npm run preview` names the catalogue file but does not open it or start a server.
 
 ## 3. Integrate React examples
 
 1. Create or choose a React TypeScript project. Configure Tailwind CSS using the setup recommended for that project's chosen toolchain.
 2. Inspect a source example such as [Template1/LandingPageTailwindReact.tsx](Template1/LandingPageTailwindReact.tsx). Inspect its imports and copy the required related modules and translation resources to appropriate paths in the destination project.
-3. Replace sample data, assets, routes and callbacks with your application equivalents. Avoid copying placeholder-only files or relying on legacy source without review.
+3. Replace sample data, assets, routes and callbacks with your application equivalents. Avoid copying placeholder-only files or relying on legacy source without review. Some example image paths are not included and some fragment links lack matching sections (for example, `#contact` in the classic landing page). Verify each route and anchor in the integrated application rather than assuming these are complete.
 4. Use the destination project's development, test and build instructions. Validate the integrated components, including all interactions, responsive states, navigation and accessibility.
 
 ## 4. Integrate Angular HTML examples

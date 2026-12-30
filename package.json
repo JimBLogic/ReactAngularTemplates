@@ -11,7 +11,7 @@
   "validate": "npm run type-check && echo 'Components validated'",
   "test": "echo 'Run tests in your project after copying components'",
     
-  "preview": "echo 'Open template-viewer.html to preview components'"
+  "preview": "echo Open component-viewer.html to browse component descriptions"
   },
   "dependencies": {
     "i18next": "^25.5.2",
