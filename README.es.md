@@ -1,0 +1,50 @@
+# Biblioteca de componentes frontend
+
+[English](README.md) · **Español**
+
+Colección de ejemplos frontend de React (TSX) y Angular (HTML) con estilos de Tailwind CSS. Son plantillas de código y ejemplos de integración, no una aplicación autónoma ni un paquete de interfaz listo para producción.
+
+## Explorar las colecciones de componentes
+
+| Tema | React | HTML de Angular |
+| --- | --- | --- |
+| [Ciberpunk (Template1)](Template1/) | Autenticación, panel de control, página de inicio, formulario de contacto, perfil, tabla | Panel de control, página de inicio, formulario de contacto, perfil, tabla |
+| [Moderno (Template2)](Template2/) | Autenticación, panel de control, página de inicio, formulario de contacto, perfil, tabla | Panel de control, página de inicio, formulario de contacto, perfil, tabla |
+| [Clásico (Template3)](Template3/) | Autenticación, panel de control, página de inicio, formulario de contacto, perfil, tabla | No disponible |
+
+Algunos ejemplos están incompletos: en Template1 y Template2, los archivos de React del panel de control, perfil y tabla solo contienen comentarios de marcador de posición. Se conservan archivos antiguos `.old.tsx` en ambas carpetas; revisa su contenido y dependencias antes de elegir un punto de partida.
+
+## Primeros pasos
+
+1. Explora las carpetas de código anteriores. Para consultar el catálogo en un navegador, descarga o clona el repositorio y abre [component-viewer.html](component-viewer.html). Muestra descripciones y rutas de los componentes React, no una vista interactiva de todos los componentes; carga scripts desde CDN externos.
+2. Comprueba que tienes Node.js y npm instalados. [package.json](package.json) declara Node.js 16+ y npm 8+ como mínimos; utiliza una versión de Node.js con soporte para comenzar nuevos proyectos.
+
+```bash
+node --version
+npm --version
+```
+
+3. Desde la raíz del repositorio, instala las dependencias fijadas y ejecuta las comprobaciones del código:
+
+```bash
+npm ci
+npm run validate
+npm run build
+```
+
+4. Integra el código elegido en tu propio proyecto de React o Angular. Consulta la [guía de integración y publicación](DEPLOYMENT.es.md).
+
+## Alcance de la integración
+
+- Los ejemplos de React están pensados para React 18+ con TypeScript y Tailwind CSS.
+- Los ejemplos de Angular son fragmentos de plantillas HTML; necesitan una aplicación Angular existente, la lógica de componentes correspondiente, enlaces de datos, rutas y recursos. Este repositorio no incluye un espacio de trabajo de Angular.
+- Los ejemplos contienen patrones de diseño adaptable, accesibilidad y validación de entradas, así como recursos de traducción en inglés, español, japonés y urdu. Son ejemplos, no garantías de accesibilidad, seguridad o localización verificadas de forma independiente.
+- Revisa los formularios, recursos de ejemplo, servicios externos y enlaces de analítica antes de integrarlos; no introduzcas credenciales reales ni datos personales en el catálogo o los ejemplos.
+
+## Qué comprueba el repositorio
+
+`npm run validate` y `npm run build` comprueban TypeScript sin generar un paquete de producción. La [configuración de TypeScript](tsconfig.json) incluye Template1 y Template2, no Template3 ni una compilación completa de Angular. Los scripts `test` y `dev` son informativos y no existe un script `npm start`. El script `preview` menciona un archivo distinto al del catálogo real; abre directamente el HTML.
+
+Estas comprobaciones no acreditan compatibilidad con navegadores, accesibilidad completa, seguridad, preparación para producción ni pruebas de extremo a extremo.
+
+**Versión del paquete:** 2.0.0 · **Licencia declarada:** MIT en package.json. No hay un archivo LICENSE independiente en esta revisión.
